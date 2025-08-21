@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+<title> we are gonna do the lits</title>
+</head>
+<body>
+<h1> this is the Ordered list</h1>
+<ol>
+<li> apple</li>
+<li> banana</li>
+<li>water melone</li>
+<li>sapota</li>
+</ol>
+<ul>
+<h1>this is the unordered list</h1>
+<li> apple</li>
+<li> banana</li>
+<li>water melone</li>
+<li>sapota</li>
+</ul>
+<hr>
+<h1>Hotel Cassandra</h1>
+<dl>
+<dt><h2>Break fast</h2>
+<dd>Dosa</dd>
+<dd>poori</dd>
+<dd>pongal</dd>
+<dd>idly</dd>
+</dt>
+<dt><h2>  Lunch</h2>
+<dd>Meals</dd>
+<dd>sambar rice</dd>
+<dd>Fried Rice</dd>
+<dd>Lemon Rice</dd>
+</dt>
+<dt><h2>Dinner</h2>
+<dd>Meals</dd>
+<dd>sambar rice</dd>
+<dd>Fried Rice</dd>
+<dd>Dosa</dd>
+<dd>poori</dd>
+</dt>
+</dl>
+</body>
+</html>
